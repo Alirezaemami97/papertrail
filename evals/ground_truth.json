@@ -1,0 +1,23 @@
+{
+  "pension_notice_ja": {
+    "doc_type_contains": "pension",
+    "language": "ja",
+    "deadline": "2026-07-31",
+    "amount_contains": "16,980",
+    "sender_contains": "Pension"
+  },
+  "resident_tax_ja": {
+    "doc_type_contains": "tax",
+    "language": "ja",
+    "deadline": "2026-08-31",
+    "amount_contains": "45,200",
+    "sender_contains": "City"
+  },
+  "health_insurance_ja": {
+    "doc_type_contains": "insurance",
+    "language": "ja",
+    "deadline": "2026-09-15",
+    "amount_contains": null,
+    "sender_contains": "City"
+  }
+}

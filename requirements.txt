@@ -1,0 +1,11 @@
+google-adk>=2.3.0
+mcp>=1.28.0
+python-dotenv>=1.0.0
+# Not imported by this project directly, but google-genai auto-uses aiohttp
+# for async transport when present — versions < 3.10 lack
+# ClientConnectorDNSError and crash mid-turn. Pin past that.
+aiohttp>=3.10
+
+# dev / test
+pytest>=8.0.0
+Pillow>=10.0.0  # renders the fabricated sample letters in scripts/
